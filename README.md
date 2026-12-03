@@ -1,10 +1,10 @@
 # Cybersecurity Portfolio
 
-A practical learning portfolio documenting hands-on cybersecurity labs, technical projects, security analysis, and continuous professional development.
+A practical learning portfolio documenting hands-on cybersecurity labs, technical projects, security analysis, academic software projects, and continuous professional development.
 
 ## About
 
-I am an aspiring cybersecurity professional building practical skills across information security, system administration, network security, web security, and defensive security operations. This repository documents my learning process and the work I can demonstrate.
+I am an aspiring cybersecurity professional building practical skills across information security, system administration, network security, web security, defensive security operations, and software development. This repository documents my learning process and the work I can demonstrate.
 
 The content is organised by technical domain. Each project is intended to explain its objective, environment, methodology, evidence, findings, and lessons learned where applicable.
 
@@ -16,7 +16,8 @@ The content is organised by technical domain. Each project is intended to explai
 - Network security and traffic analysis
 - Database security and access control
 - Security risk assessment and compliance fundamentals
-- Python, Bash, and PowerShell for learning and automation
+- Python, Bash, PowerShell, C++, and application development
+- Academic information systems and programming projects
 
 ## Repository structure
 
@@ -31,6 +32,8 @@ The content is organised by technical domain. Each project is intended to explai
 | [07_Programming-and-Automation](07_Programming-and-Automation/) | Scripts and small automation projects |
 | [08_Certificates-and-Training](08_Certificates-and-Training/) | Training records, courses, and verified certificates |
 | [09_Projects-and-Research](09_Projects-and-Research/) | Integrated labs, research, and personal projects |
+| [10_Academic-Projects](10_Academic-Projects/) | University coursework and academic software development projects |
+| [11_HackTheBox](11_HackTheBox/) | Reports from completed Hack The Box machines and selected video walkthroughs |
 
 ## How projects are documented
 
@@ -44,21 +47,21 @@ Where relevant, a project may include:
 - **Recommendations** — practical improvements and defensive measures
 - **References** — vendor documentation and other reliable sources
 
-Not every project needs every section. Documentation should be proportionate to the scope of the work, and conclusions should not go beyond what the evidence supports.
+Documentation is proportionate to the scope of each project. A completed Hack The Box machine normally has one concise project folder containing its report and only the relevant evidence. A video walkthrough is optional and will be included only for selected machines.
 
 ## Responsible and safe use
 
 All practical security testing documented here is intended for systems I own or have explicit permission to assess, including isolated training environments and intentionally vulnerable labs.
 
 - Do not use the material to access, disrupt, or test systems without authorisation.
-- Do not publish passwords, tokens, private keys, personal data, or sensitive environment details.
+- Do not publish passwords, tokens, private keys, flags where platform rules prohibit disclosure, personal data, or sensitive environment details.
 - Sanitise IP addresses, hostnames, usernames, logs, screenshots, and configuration files when they could expose private infrastructure or individuals.
 - Respect the terms and content-sharing rules of training platforms and third-party materials.
 - Findings are presented for educational purposes and are not a guarantee that a system is secure.
 
 ## Accuracy and scope
 
-This is a learning portfolio, not a claim of professional employment, commercial penetration-testing experience, or production SOC responsibility. Training exercises, simulated incidents, and personal projects will be labelled as such. Tools used in a lab do not by themselves establish professional proficiency.
+This is a learning portfolio, not a claim of professional employment, commercial penetration-testing experience, or production SOC responsibility. Training exercises, simulated incidents, academic assignments, and personal projects will be labelled as such. Tools used in a lab do not by themselves establish professional proficiency.
 
 ## Languages
 
