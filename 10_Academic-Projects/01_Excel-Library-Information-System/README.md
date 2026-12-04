@@ -5,15 +5,13 @@
 **Platform:** Microsoft Excel  
 **Dataset:** 40 book records, 8 attributes, 189 total copies
 
-## Overview
+## Project overview
 
-This project demonstrates a structured, spreadsheet-based approach to managing and analysing catalogue data. Using a school-library scenario, a dataset of 40 book records was organised around eight defined attributes and processed with Excel's sorting, filtering, database functions, subtotals, pivot tables, and charts.
+This project presents a structured approach to organising, retrieving, and analysing catalogue data in Microsoft Excel. A school-library catalogue is used as the practical scenario. The workbook contains 40 book records, each described by eight fields, and demonstrates sorting, filtering, criteria-based selection, aggregation, database functions, summary tables, and charts.
 
-The emphasis is on practical data operations: defining a consistent record structure, retrieving records under compound criteria, calculating grouped metrics, and presenting results.
+The purpose of this portfolio entry is to demonstrate practical data-handling and spreadsheet-analysis skills. The work is accurately described as spreadsheet-based data management; it is not presented as a SQL database or a relational database management system.
 
-## Dataset design
-
-Each row represents one book record. The eight fields are:
+## Dataset structure
 
 | Field | Data type | Purpose |
 |---|---|---|
@@ -23,42 +21,40 @@ Each row represents one book record. The eight fields are:
 | Genre | Text | Classification |
 | Publication year | Numeric | Publication metadata |
 | Quantity | Numeric | Number of copies |
-| Price | Numeric | Example unit price |
+| Price | Numeric | Unit price in the sample dataset |
 | Condition | Text | Item condition category |
 
-The source dataset contains 40 records with unique IDs from 1001 to 1040. The workbook includes supporting sheets for field descriptions, instructions, sorting, filtering, criteria, subtotals, and summary analysis. The values are educational sample data, not a live library inventory.
+The catalogue contains 40 records with unique IDs from 1001 to 1040. The total quantity is 189 copies. The values are educational sample data, not a live library inventory.
 
-## Implemented capabilities
+## Implemented operations
 
 ### Data organisation and retrieval
 - Structured tabular dataset with consistent field headers
-- Unique numeric identifiers for all 40 records
+- Unique numeric identifiers for all records
 - Multi-level sorting by genre and publication year
-- AutoFilter examples using OR and AND logic
-- Top-N filtering for the five lowest price values (ties at the boundary can return more than five records)
+- AutoFilter examples using alternative (OR) and simultaneous (AND) conditions
+- Selection of the lowest price values (six records are returned because the boundary value is shared)
 - Filtering by item condition
 
-### Criteria-based querying
-Advanced Filter criteria demonstrate:
-- Inclusive publication-year range (1900–2000)
+### Criteria-based filtering
+Advanced Filter examples cover:
+- Inclusive publication-year range from 1900 to 2000
 - Selection by a list of genres
 - Formula-based selection combining publication year and price
 - Quantity threshold of at least seven copies
 
 ### Aggregation and analysis
 - Subtotals by genre
-- Database functions: DSUM, DAVERAGE, DCOUNTA, and DMAX
+- Excel database functions: DSUM, DAVERAGE, DCOUNTA, and DMAX
 - Pivot-table summaries by genre
 - Cross-tabulation by genre and condition
 - Charts for visual comparison
 
 ## Verified results
 
-The workbook was inspected programmatically. The main catalogue contains 40 populated records, 40 unique IDs, eight populated attributes per record, and 189 total copies.
-
-| Analysis | Verified result |
+| Analysis | Result |
 |---|---:|
-| Total catalogue records | 40 |
+| Catalogue records | 40 |
 | Unique book IDs | 40 |
 | Total copies | 189 |
 | DSUM — copies in genre “Роман” | 29 |
@@ -82,12 +78,13 @@ Genre subtotals reconcile to 189 copies. Condition totals also reconcile to 189:
 
 **Tool:** Microsoft Excel.
 
-This is a spreadsheet-based data-management exercise. It applies selected database concepts and Excel database functions to a structured range. It does **not** implement a SQL database or relational DBMS: the work does not include SQL queries, relational constraints, database normalisation, multi-user transactions, server-side storage, or application-level access control.
+This is a spreadsheet-based data-management exercise applying selected database concepts and Excel database functions to a structured range. It does not implement SQL queries, relational constraints, database normalisation, multi-user transactions, server-side storage, or application-level access control.
 
-## Deliverables
+## Project files
 
-The reviewed portfolio workbook and the detailed case-study document are being prepared for public release alongside this project description.
+The project package is intended to contain:
 
-## Data note
+- `Library_Data_Management_Excel_Portfolio.xlsx` — reviewed Excel workbook
+- `Library_Data_Management_Excel_Case_Study_Reviewed.docx` — English project report
+- `Отчёт_по_управлению_и_анализу_данных_в_Excel.docx` — Russian project report
 
-The catalogue is educational sample data. Its prices, quantities, and condition values must not be interpreted as a real institution's inventory.
