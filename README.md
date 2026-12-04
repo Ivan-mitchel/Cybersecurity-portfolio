@@ -18,6 +18,7 @@ The content is organised by technical domain. Each project is intended to explai
 - Security risk assessment and compliance fundamentals
 - Python, Bash, PowerShell, C++, and application development
 - Academic information systems and programming projects
+- Development of reusable scripts and security utilities
 
 ## Repository structure
 
@@ -29,11 +30,12 @@ The content is organised by technical domain. Each project is intended to explai
 | [04_Network-Security](04_Network-Security/) | Networking labs, traffic analysis, and network defence |
 | [05_Database-Security](05_Database-Security/) | Database access control, protection, and recovery |
 | [06_Security-Compliance](06_Security-Compliance/) | Risk, threat modelling, audits, and security documentation |
-| [07_Programming-and-Automation](07_Programming-and-Automation/) | Scripts and small automation projects |
+| [07_Programming-and-Automation](07_Programming-and-Automation/) | Programming exercises and broader automation projects |
 | [08_Certificates-and-Training](08_Certificates-and-Training/) | Training records, courses, and verified certificates |
 | [09_Projects-and-Research](09_Projects-and-Research/) | Integrated labs, research, and personal projects |
 | [10_Academic-Projects](10_Academic-Projects/) | University coursework and academic software development projects |
 | [11_HackTheBox](11_HackTheBox/) | Reports from completed Hack The Box machines and selected video walkthroughs |
+| [12_Security-Scripts](12_Security-Scripts/) | Reviewed scripts and reusable tools for security learning, analysis, and automation |
 
 ## How projects are documented
 
