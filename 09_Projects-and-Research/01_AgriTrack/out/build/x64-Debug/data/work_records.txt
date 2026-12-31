@@ -1,0 +1,2 @@
+id|field_id|employee_id|machine_id|work_type|date|area
+1|1|2|1|Вспашка|2026-04-12|18

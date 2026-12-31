@@ -1,0 +1,2 @@
+id|name|area_hectares|soil_type
+1|Северное поле|42.5|Суглинистая
