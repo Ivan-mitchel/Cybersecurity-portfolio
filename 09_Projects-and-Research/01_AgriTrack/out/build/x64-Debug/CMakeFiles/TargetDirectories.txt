@@ -1,3 +1,0 @@
-D:/БГУИР 2 курс/Курсовая Програмирование С++/AIS13/out/build/x64-Debug/CMakeFiles/AgriculturalIS.dir
-D:/БГУИР 2 курс/Курсовая Програмирование С++/AIS13/out/build/x64-Debug/CMakeFiles/edit_cache.dir
-D:/БГУИР 2 курс/Курсовая Програмирование С++/AIS13/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

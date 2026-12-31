@@ -1,4 +1,0 @@
-type|id|model|year|condition|specific_value
-Tractor|1|Беларус-82.1|2021|Хорошее|81
-Harvester|2|Полесье GS12|2020|Хорошее|6
-Seeder|3|Amazone D9|2022|Отличное|3

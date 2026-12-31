@@ -1,3 +1,0 @@
-type|id|full_name|position|specific_value
-Agronomist|1|Иван Петров|Агроном|Зерновые культуры
-MachineOperator|2|Алексей Смирнов|Механизатор|Категория B
