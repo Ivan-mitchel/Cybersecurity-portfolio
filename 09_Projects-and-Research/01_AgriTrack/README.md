@@ -1,61 +1,99 @@
-# AgriTrack — Agricultural Operations Management System
+# AgriTrack
+### Agricultural Operations Management System
 
-AgriTrack is a C++17 console application for managing core operational data of a small agricultural enterprise. It brings together information about machinery, employees, fields, crops and field-work records, validates relationships between entities, and calculates expected crop output.
+AgriTrack is a C++17 console application that models core operational records for a small agricultural enterprise. It brings together agricultural machinery, employees, fields, crops and field-work records in one application.
 
-## Features
+The project demonstrates object-oriented modelling, inheritance and polymorphism, input validation, relationship checks, file-based persistence and automated regression testing.
 
-- Manage agricultural machinery and employee records.
-- Maintain field and crop information.
-- Register field-work records linked to existing fields, employees and machinery.
-- Validate identifiers, numeric input, dates and business constraints.
-- Calculate expected crop output from field area and crop yield.
-- Save and restore application data using structured text files.
-- Reject invalid data files without partially replacing the current in-memory dataset.
+## Capabilities
 
-## Domain model
-
-The application includes AgriculturalMachine, Employee, Tractor, Harvester, Seeder, Agronomist, MachineOperator, Field, Crop and WorkRecord. FarmManagementSystem manages the collections and business rules, while FileStorage handles persistence.
+- Maintain records for tractors, harvesters and seeders.
+- Maintain employee records for agronomists and machine operators.
+- Register fields, crops and field-work operations.
+- Validate identifiers, numeric input, dates and references between records.
+- Estimate expected crop output using field area × expected yield.
+- Save and load application data from structured text files.
+- Load data into a temporary model and replace the active dataset only after the complete set of files has been parsed and validated.
 
 ## Technology
 
-- C++17
-- CMake
-- Standard Template Library (STL)
-- Object-oriented design and polymorphism
-- Text-file persistence
-- Automated smoke/regression test
+| Area | Implementation |
+|---|---|
+| Language | C++17 |
+| Build system | CMake |
+| Standard library | STL, filesystem, streams, containers |
+| Design | Object-oriented programming, inheritance, polymorphism |
+| Persistence | Structured text files |
+| Testing | Python smoke/regression test |
+
+## Repository layout
+
+```text
+AgriTrack/
+├── include/       # Class and interface declarations
+├── src/           # Application implementation
+├── tests/         # Automated smoke/regression test
+├── docs/          # Project report
+├── CMakeLists.txt
+├── BUILD_INSTRUCTIONS_RU.txt
+├── README.md
+└── .gitignore
+```
 
 ## Build
 
-Requirements: a C++17 compiler and CMake. From the directory containing CMakeLists.txt:
+Requirements:
+- C++17-compatible compiler
+- CMake 3.16 or newer
+
+Configure and build:
 
 ```bash
 cmake -S . -B build
 cmake --build build --config Release
 ```
 
-On Windows, the project can be opened as a CMake folder in Microsoft Visual Studio with the C++ desktop development workload installed.
+On Windows, open the project directory in Visual Studio using **File → Open → Folder**. Visual Studio will configure the CMake project; select the `AgriculturalIS` target and build it. Detailed Windows notes are available in [BUILD_INSTRUCTIONS_RU.txt](BUILD_INSTRUCTIONS_RU.txt).
 
-Run the executable from a working directory where it can create and read its data directory. See BUILD_INSTRUCTIONS_RU.txt for additional Windows guidance.
+Run the executable from a working directory where it can create and access the `data/` directory.
 
-## Data storage
+## Data files
 
-The application uses five text files: machines.txt, employees.txt, fields.txt, crops.txt and work_records.txt. Keep these files together when moving an existing dataset.
+The application stores its dataset in five text files:
 
-## Validation
+- `machines.txt`
+- `employees.txt`
+- `fields.txt`
+- `crops.txt`
+- `work_records.txt`
 
-The automated smoke/regression test covers startup, expected-yield calculation, invalid numeric input, duplicate identifiers, invalid calendar dates, field-area constraints, save/load round-trip and rejection of an invalid file header.
+These files are created in the application's `data/` working directory when data is saved. Keep the five files together when transferring a saved dataset.
 
-A test run in the available GCC 14.2 environment with C++17 completed successfully. The original project materials also record a successful x64-Debug build with Visual Studio/MSVC on the developer's Windows machine.
+## Tests
 
-## Known limitations
+Run the smoke/regression test against a built executable:
 
-- Console interface; no graphical or web UI.
-- No authentication, role-based access control or audit trail.
-- File writes are sequential rather than transactional.
-- No concurrent multi-user access or scheduled backup.
-- Editing and deletion workflows are not implemented in the current version.
+```bash
+python tests/smoke_test.py <path-to-executable>
+```
 
-## Project documentation
+The test exercises application startup, expected-yield calculation, invalid numeric input, duplicate identifiers, invalid calendar dates, field-area constraints, save/load round-trip and rejection of an invalid data-file header.
 
-The documentation/ directory contains the project report and supporting screenshots.
+A previous validation run in the available GCC 14.2 environment completed successfully. The original project notes also record a successful Visual Studio/MSVC x64-Debug build. These are recorded test results, not a claim that every compiler and platform has been independently verified.
+
+## Design boundaries and known limitations
+
+- The current interface is console-based.
+- The application has no authentication, role-based permissions or audit log.
+- It is designed for a single local user; concurrent access is not implemented.
+- File updates are sequential and are not an atomic multi-file transaction.
+- Editing and deletion workflows are not currently implemented.
+- No automated backup or database server is included.
+
+## Documentation
+
+The project report is available in [docs/AgriTrack_Project_Report.docx](docs/AgriTrack_Project_Report.docx).
+
+## Project status
+
+This repository presents the current implementation and its supporting test/documentation materials. Features not listed above should be treated as outside the current scope.
