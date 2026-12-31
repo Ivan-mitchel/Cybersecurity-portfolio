@@ -1,0 +1,30 @@
+# Build output
+/build/
+/out/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/build.ninja
+/.vs/
+/.vscode/
+
+# Compiled binaries and debug symbols
+*.exe
+*.dll
+*.obj
+*.o
+*.ilk
+*.pdb
+*.lib
+*.a
+
+# Runtime data
+/data/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.user
+*.suo
